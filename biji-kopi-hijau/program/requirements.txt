@@ -1,0 +1,4 @@
+ultralytics>=8.3,<9
+streamlit>=1.40
+opencv-python>=4.9
+PyYAML>=6.0

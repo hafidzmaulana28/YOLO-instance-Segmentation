@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+runs/
+reports/*.json
+reports/*.csv
+reports/*.png
+uploads/

@@ -1,0 +1,15 @@
+path: D:/biji-kopi-hijau/dataset
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: biji_normal
+  1: biji_berkulit_tanduk
+
+roboflow:
+  workspace: hafidz-maulana
+  project: bijikopi-qznc6
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/hafidz-maulana/bijikopi-qznc6/dataset/4

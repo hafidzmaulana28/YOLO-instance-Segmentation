@@ -1,0 +1,16 @@
+# Python virtual environment
+biji-kopi-hijau/.venv/
+biji-kopi-hijau/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Training output
+**/runs/
+
+# Prediction output
+**/predictions/
+
+# VS Code
+.vscode/
